@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nikitha H | Graphic Designer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Handwritten font -->
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@300;400;500&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- STICKY NAVBAR -->
+<header class="navbar">
+  <nav>
+    <a href="#intro" >Home</a>
+    <a href="#about" >About</a>
+    <a href="#projects" >Works</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- INTRO VIDEO -->
+<section id="intro">
+  <video autoplay muted loop playsinline preload="auto">
+    <source src="assets/video/media (7).mp4" type="video/mp4">
+  </video>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-overlay">
+    <h1 class="intro-line">
+  Hi, I’m <span class="name-script">Nikitha H</span>
+</h1>
+
+    <h3 class="subheading">GRAPHIC DESIGNER</h3>
+
+    <p class="about-text">
+      I am a passionate graphic design student with a strong interest in visual
+      communication and creative problem-solving. I enjoy turning concepts into
+      meaningful and engaging designs that communicate clearly and effectively.
+      Skilled in Adobe Creative Suite.
+      <br><br>
+      I am eager to learn, collaborate with teams, and gain real-world experience
+      while continuously improving my design skills and expanding my portfolio.
+    </p>
+
+    <div class="tools">
+      <img src="assets/logos/icons skills.png" alt="Photoshop">
+      
+    </div>
+  </div>
+</section>
+<!--PROJECTS-->
+<section id="projects">
+  <h2>Works</h2>
+
+  <div class="projects-grid">
+
+    <div class="project-card reveal"
+      onclick="openProject(
+        'Brand Identity Design',
+        'Logo design, typography, color systems, and complete brand guidelines.',
+        'advertising_and_media.pdf',
+        'pdf'
+      )">
+      Advertising
+    </div>
+
+    <div class="project-card reveal"
+      onclick="openProject(
+        'Packaging',
+        'Creative poster designs for marketing and promotional campaigns.',
+        'packaging.pdf',
+        'pdf'
+        )">
+      Packaging
+    </div>
+
+    <div class="project-card reveal"
+      onclick="openProject(
+        'Social Media Creatives',
+        'Instagram and Facebook creatives designed for brand engagement.',
+        'UI_UX _PROJECT.pdf',
+        'pdf'
+      )">
+      UI UX Design
+    </div>
+    <div class="project-card reveal"
+  onclick="openProject(
+    'Motion Graphics Project',
+    'Animated branding video.',
+    'MOTION GRAPHICS(6SEM).mp4',
+    'video'
+  )">
+  Motion Graphics
+</div>
+<div class="project-card reveal"
+  onclick="openProject(
+    'Logo Creations',
+    'The logos created for various organizations.',
+    'logos-100.jpg',
+    'pdf'
+  )">
+  Logos
+</div>
+<div class="project-card reveal"
+  onclick="openProject(
+    'Design Thesis',
+    'It is the research which is made on DESIGN TRENDS & SOCIAL MEDIA INFLUENCE.',
+    'Design Thesis VII sem vertical (Nikitha h)_new.pdf',
+    'pdf'
+  )">
+  Design Thesis
+</div>
+
+    </div>
+    
+  </div>
+</section>
+
+<!-- CONTACT -->
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-overlay">
+    <h2 class="contact-title">Contact Me</h2>
+
+    <!-- Email -->
+    <div class="contact-row">
+      <i class="fa-solid fa-envelope contact-icon"></i>
+      <span class="contact-label">Email</span>
+      <a
+        class="contact-value2"
+        href="mailto:nikithacreatiions@gmail.com"
+      >
+        nikithacreatiions@gmail.com
+      </a>
+    </div>
+
+    <!-- Instagram -->
+    <div class="contact-row">
+      <i class="fa-brands fa-instagram contact-icon"></i>
+      <span class="contact-label">Instagram</span>
+      <a
+        class="contact-value2"
+        href="https://www.instagram.com/nikithacreatiions/?hl=en"
+        target="_blank"
+      >
+        @nikithacreatiions
+      </a>
+    </div>
+
+    <!-- LinkedIn -->
+    <div class="contact-row">
+      <i class="fa-brands fa-linkedin contact-icon"></i>
+      <span class="contact-label">LinkedIn</span>
+      <a
+        class="contact-value2"
+        href="https://www.linkedin.com/in/nikitha-h-a603812b5/"
+        target="_blank"
+      >
+        Nikitha H
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROJECT MODAL -->
+<div class="modal" id="projectModal">
+  <div class="modal-content">
+    <span class="close" onclick="closeProject()">×</span>
+
+    <h3 id="modalTitle"></h3>
+    <p id="modalDescription"></p>
+
+    <iframe id="projectFrame"></iframe>
+
+    <video id="projectVideo" controls></video>
+  </div>
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

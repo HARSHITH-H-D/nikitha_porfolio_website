@@ -41,7 +41,7 @@ section {
   margin: 0 55px;
   text-decoration: none;
   font-weight: 5000;
-  font-family: 'Montserrat', sans-serif;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
   font-style: initial;
 }
 
@@ -54,6 +54,7 @@ section {
 /* INTRO SECTION */
 /* Fullscreen video container */
 /* INTRO CONTAINER */
+/* INTRO SECTION */
 #intro {
   position: relative;
   width: 100%;
@@ -62,36 +63,34 @@ section {
   background: black;
 }
 
-/* VIDEO */
+#intro {
+  height: calc(var(--vh, 1vh) * 100);
+}
+
+
+/* VIDEO – DESKTOP + MOBILE SAFE */
 #intro video {
   position: absolute;
   top: 50%;
   left: 50%;
 
+  width: auto;
+  height: auto;
+
   min-width: 100%;
   min-height: 100%;
-
-  width: 100%;
-  height: 100%;
 
   transform: translate(-50%, -50%);
   object-fit: cover;
 }
 
-
-#intro::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(0,0,0,0.4), rgba(0,0,0,0.4));
-  pointer-events: none;
+/* Fix mobile viewport height */
+@supports (-webkit-touch-callout: none) {
+  #intro {
+    height: -webkit-fill-available;
+  }
 }
 
-
-#intro * {
-  position: relative;
-  z-index: 2;
-}
 
 /* ABOUT */
 /* ABOUT SECTION */
@@ -118,7 +117,7 @@ section {
   width: 100%;
   padding: 80px;
 
-  
+  background: rgba(122, 236, 238, 0.65);
   backdrop-filter: blur(4px);
 
   color: #000000;
@@ -197,8 +196,7 @@ section {
   font-weight: 500;
 
   border-radius: 14px;
-position: relative;
-overflow: hidden;
+
   transform: translateY(30px) scale(0.95);
   opacity: 0;
 
@@ -218,15 +216,7 @@ overflow: hidden;
 .project-card.active {
   transform: translateY(0) scale(1);
   opacity: 1;
-  z-index:1;
-  color: #000000;
 }
-
-.project-card h3,
-.project-card p {
-  color: #000000;
-}
-
 
 /* HOVER (DESKTOP) */
 @media (hover: hover) {
@@ -249,7 +239,6 @@ overflow: hidden;
   );
   opacity: 0;
   transition: opacity 0.3s ease;
-  color: #000000;
 }
 
 .project-card:hover::after {
@@ -262,36 +251,19 @@ overflow: hidden;
 }
 
 /* MODAL */
-/* FIX MODAL OVER INTRO VIDEO */
 .modal {
+  display: none;
   position: fixed;
   inset: 0;
-  background: rgba(0,0,0,0.85);
-  display: none;
-  justify-content: center;
-  align-items: center;
-  z-index: 9999;
+  background: rgba(0,0,0,0.8);
 }
 
 .modal-content {
   background: #ffffff;
-  width: 90%;
-  max-width: 900px;
-  max-height: 85vh;
-  padding: 30px;
-  overflow-y: auto;
-  position: relative;
-  color:#000000
+  padding: 20px;
+  width: 80%;
+  margin: 5% auto;
 }
-
-.modal iframe,
-.modal video {
-  width: 100%;
-  height: 70vh;
-  border: none;
-  display: none;
-}
-
 
 .modal iframe {
   width: 100%;
@@ -374,23 +346,8 @@ overflow: hidden;
 }
 
 /* Contact rows */
-.contact-row {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  margin: 20px 0;
-  flex-wrap: wrap;
-}
-
-.contact-icon {
-  font-size: 22px;
-  color: #c7efd9;
-   transition: transform 0.3s ease;
-}
-
-.contact-row:hover .contact-icon {
-  transform: scale(1.2);
+.contact-line {
+  margin: 18px 0;
 }
 
 /* Label text */
@@ -402,20 +359,13 @@ overflow: hidden;
 }
 
 /* Value text */
-
-
-.contact-value2 {
+.contact-value {
   font-family: 'Montserrat', sans-serif;
   font-size: 16px;
   font-weight: 400;
+  margin-left: 12px;
   color: #c7efd9;
-  text-decoration: none;
 }
-
-.contact-value2:hover {
-  text-decoration: underline;
-}
-
 
 
 
@@ -448,17 +398,6 @@ overflow: hidden;
 
   .name-script {
     font-size: 48px;
-  }
-}
-
-@media (max-width: 480px) {
-  .contact-row {
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .contact-icon {
-    font-size: 26px;
   }
 }
 
@@ -532,14 +471,36 @@ overflow: hidden;
 
 @media (max-width: 768px) {
   #intro video {
-    width: 180vw;
-    height: auto;
+    object-fit: contain;
+    background: black;
   }
 }
+
 
 @media (max-width: 768px) {
   .modal iframe {
     height: 60vh;
   }
+}
+
+/* ORIENTATION LOCK OVERLAY */
+#rotateOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 9999;
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.rotate-box {
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  letter-spacing: 1.5px;
 }
 

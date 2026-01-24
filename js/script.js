@@ -69,3 +69,34 @@ reveals.forEach(section => {
   setVH();
   window.addEventListener('resize', setVH);
   window.addEventListener('orientationchange', setVH);
+
+   function setVH() {
+    let vh = window.innerHeight * 0.01;
+    document.documentElement.style.setProperty('--vh', `${vh}px`);
+  }
+
+  setVH();
+  window.addEventListener('resize', setVH);
+  window.addEventListener('orientationchange', setVH);
+
+  /* MOBILE ORIENTATION CHECK */
+function checkOrientation() {
+  const overlay = document.getElementById("rotateOverlay");
+
+  if (window.innerWidth < 768) {
+    if (window.innerHeight > window.innerWidth) {
+      overlay.style.display = "flex";
+      document.body.style.overflow = "hidden";
+    } else {
+      overlay.style.display = "none";
+      document.body.style.overflow = "auto";
+    }
+  } else {
+    overlay.style.display = "none";
+    document.body.style.overflow = "auto";
+  }
+}
+
+window.addEventListener("load", checkOrientation);
+window.addEventListener("resize", checkOrientation);
+window.addEventListener("orientationchange", checkOrientation);

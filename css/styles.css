@@ -40,14 +40,22 @@ section {
   color: #ffffff;
   margin: 0 55px;
   text-decoration: none;
-  font-weight: 5000;
-  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-  font-style: initial;
+  font-size: 22px;
+  transition: color 0.3s ease, transform 0.3s ease;
 }
 
+/* Hover effect */
 .navbar a:hover {
   color: #c7efd9;
+  transform: scale(1.2);
 }
+
+/* Active tap feedback (mobile) */
+.navbar a:active {
+  transform: scale(0.95);
+   color: #c7efd9;
+}
+
 
 /* INTRO */
 

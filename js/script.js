@@ -122,3 +122,19 @@ window.addEventListener("scroll", () => {
     }
   });
 });
+
+/* FADE-IN OBSERVER */
+const fadeElements = document.querySelectorAll(".fade-in");
+
+const fadeObserver = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+      }
+    });
+  },
+  { threshold: 0.2 }
+);
+
+fadeElements.forEach(el => fadeObserver.observe(el));

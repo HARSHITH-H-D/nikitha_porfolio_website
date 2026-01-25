@@ -352,6 +352,7 @@ section {
   width: 60%;
   max-width: 900px;
   border-radius: 4px;
+  padding-bottom:50px;
 }
 
 /* Script heading */
@@ -359,7 +360,7 @@ section {
   font-family: 'Allura', cursive;
   font-size: 48px;
   font-weight: 400;
-  margin-bottom: 40px;
+ 
   padding-bottom:50px;
 }
 
@@ -374,7 +375,7 @@ section {
   font-size: 16px;
   font-weight: 500;
   letter-spacing: 2px;
-  padding-bottom:50px;
+  
 }
 
 /* Value text */
@@ -384,7 +385,7 @@ section {
     font-size: 16px;
     font-weight: 400;
     margin-left: 12px;
-    padding-bottom:50px;
+   
     color: #c7efd9;
 }
 

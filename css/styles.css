@@ -185,6 +185,7 @@ section {
   background: #0c5b63;
   padding: 80px;
   color: #ffffff;
+  text-align:centre;
   background-color: #0c5b63;
   min-height: 100vh;
 }
@@ -351,6 +352,7 @@ section {
   font-size: 48px;
   font-weight: 400;
   margin-bottom: 40px;
+  padding-bottom:10px;
 }
 
 /* Contact rows */
@@ -364,6 +366,7 @@ section {
   font-size: 16px;
   font-weight: 500;
   letter-spacing: 2px;
+  padding-bottom:10px;
 }
 
 /* Value text */
@@ -373,6 +376,7 @@ section {
     font-size: 16px;
     font-weight: 400;
     margin-left: 12px;
+    padding-bottom:10px;
     color: #c7efd9;
 }
 

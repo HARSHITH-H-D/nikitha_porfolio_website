@@ -343,6 +343,8 @@ section {
 
   color: #ffffff;
   text-align: center;
+  line-height:5;
+  padding-bottom:50px;
 }
 
 /* Centered dark box */
@@ -352,7 +354,7 @@ section {
   width: 60%;
   max-width: 900px;
   border-radius: 4px;
-  padding-bottom:50px;
+  
 }
 
 /* Script heading */
@@ -360,8 +362,6 @@ section {
   font-family: 'Allura', cursive;
   font-size: 48px;
   font-weight: 400;
- 
-  padding-bottom:50px;
 }
 
 /* Contact rows */

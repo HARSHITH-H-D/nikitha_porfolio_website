@@ -190,6 +190,14 @@ section {
   min-height: 100vh;
 }
 
+.projects-title {
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  font-weight: 500;
+  margin-bottom: 60px;
+  color: #ffffff;
+}
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

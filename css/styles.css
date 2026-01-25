@@ -360,7 +360,7 @@ section {
   font-size: 48px;
   font-weight: 400;
   margin-bottom: 40px;
-  padding-bottom:10px;
+  padding-bottom:50px;
 }
 
 /* Contact rows */
@@ -374,7 +374,7 @@ section {
   font-size: 16px;
   font-weight: 500;
   letter-spacing: 2px;
-  padding-bottom:10px;
+  padding-bottom:50px;
 }
 
 /* Value text */
@@ -384,7 +384,7 @@ section {
     font-size: 16px;
     font-weight: 400;
     margin-left: 12px;
-    padding-bottom:10px;
+    padding-bottom:50px;
     color: #c7efd9;
 }
 

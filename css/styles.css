@@ -385,36 +385,39 @@ section {
 }
 
 /* FOOTER */
-.site-footer {
-  background-color: #00222a;
-  padding: 25px 15px;
-  text-align: center;
+.footer-text {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
 }
 
-.footer-text {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 14px;
-  color: #c7efd9;
-  letter-spacing: 1px;
-  margin: 0;
+.footer-person {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo {
+  width: 22px;
+  height: auto;
+  object-fit: contain;
 }
 
 .footer-name {
   font-weight: 500;
-  color: #ffffff;
 }
 
-/* FADE-IN ON SCROLL */
-.fade-in {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+.footer-link {
+  text-decoration: none;
+  color: inherit;
 }
 
-.fade-in.active {
-  opacity: 1;
-  transform: translateY(0);
+.footer-separator {
+  margin: 0 8px;
 }
+
 
 .fade-in:nth-child(1) { transition-delay: 0.1s; }
 .fade-in:nth-child(2) { transition-delay: 0.2s; }
@@ -541,6 +544,18 @@ section {
     line-height: 1.6;
   }
 }
+
+@media (max-width: 600px) {
+  .footer-text {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer-separator {
+    display: none;
+  }
+}
+
 
 /* ORIENTATION LOCK OVERLAY */
 #rotateOverlay {

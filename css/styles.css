@@ -389,6 +389,7 @@ section {
   background-color: #00222a;
   padding: 25px 15px;
   text-align: center;
+  color:#ffffff;
 }
 
 .footer-text {
@@ -404,6 +405,7 @@ section {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  color:#ffffff;
 }
 
 .footer-logo {
@@ -414,6 +416,7 @@ section {
 
 .footer-name {
   font-weight: 500;
+  color:#ffffff;
 }
 
 .footer-link {

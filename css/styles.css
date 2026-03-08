@@ -398,14 +398,14 @@ section {
   justify-content: center;
   align-items: center;
   gap: 12px;
-  color:#ffffff;
+  color:#000000;
 }
 
 .footer-person {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color:#ffffff;
+  color:#000000;
 }
 
 .footer-logo {
@@ -416,7 +416,7 @@ section {
 
 .footer-name {
   font-weight: 500;
-  color:#ffffff;
+  color:#000000;
 }
 
 .footer-link {
